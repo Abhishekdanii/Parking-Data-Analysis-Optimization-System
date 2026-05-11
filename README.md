@@ -169,54 +169,6 @@ The SQL Query 10 in `analysis_queries.sql` tracks locations that consistently ex
 
 ---
 
-## 📸 Screenshots
 
-> *(Add your own screenshots after completing the Excel dashboard)*
 
-| Screenshot | Description |
-|------------|-------------|
-| `screenshots/dashboard_overview.png` | Full Excel dashboard view |
-| `screenshots/pivot_revenue.png` | Revenue by location pivot table |
-| `screenshots/occupancy_heatmap.png` | Occupancy rate color heatmap |
-| `screenshots/sql_results.png` | Sample SQL query output |
 
----
-
-## 📝 Resume-Ready Project Description
-
-> Copy-paste this into your resume or LinkedIn profile:
-
-**Parking Data Analysis & Optimization System** *(Jan 2024)*
-- Designed and executed an end-to-end data analysis project on 200+ records of urban parking data using **Python (Pandas), SQL, and Excel**
-- Performed data cleaning including null imputation, duplicate removal, and anomaly correction, improving data quality by ~15%
-- Wrote 12 SQL queries to analyze revenue trends, peak occupancy, and underutilized locations, surfacing ₹10K+/day in potential revenue recovery
-- Built an interactive Excel dashboard with Pivot Tables, slicers, and dynamic charts for real-time location performance monitoring
-- Derived 6 actionable business insights and proposed data-driven optimization strategies including dynamic pricing and SLA tracking
-
----
-
-## 🤝 Contributing
-
-This is a portfolio project, but suggestions are welcome! Feel free to:
-- Open an issue for bugs or improvements
-- Fork and enhance with Power BI or Tableau visualizations
-- Add machine learning models for demand forecasting
-
----
-
-## 📄 License
-
-This project is open source under the [MIT License](LICENSE).
-
----
-
-## 👤 Author
-
-**[Your Name]**
-- 📧 your.email@example.com
-- 💼 [LinkedIn](https://linkedin.com/in/yourprofile)
-- 🐱 [GitHub](https://github.com/yourusername)
-
----
-
-*Built as part of a Data Analyst Intern portfolio project • January 2024*
